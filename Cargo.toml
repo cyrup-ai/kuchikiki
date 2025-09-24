@@ -1,0 +1,27 @@
+[package]
+name = "kuchikiki"
+version = "0.8.8-speedreader"
+authors = [ "Brave Authors", "Ralph Giles <rgiles@brave.com>", "Simon Sapin <simon.sapin@exyr.org>",]
+license = "MIT"
+description = "(口利き) HTML tree manipulation library"
+repository = "https://github.com/brave/kuchikiki"
+edition = "2018"
+
+[lib]
+name = "kuchikiki"
+
+[dependencies]
+cssparser = "0.35.0"
+selectors = { path = "../stylo/selectors" }
+indexmap = "2.11.4"
+precomputed-hash = "0.1.1"
+
+[dev-dependencies]
+tempfile = "3.23.0"
+
+[dependencies.html5ever]
+path = "../html5ever/html5ever"
+
+[dependencies.zeroshot-workspace-hack]
+version = "0.1"
+path = "../../workspace-hack"
